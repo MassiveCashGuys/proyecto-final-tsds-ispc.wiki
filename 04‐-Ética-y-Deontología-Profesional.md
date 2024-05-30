@@ -1,7 +1,7 @@
 <!-- TAREA: Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,
 Empleados) y si tendrán un contrato con que cláusulas. -->
 
-# Definición del Grupo: 
+# 1-Definición del Grupo: 
 
 1- **CEO** (Director Ejecutivo): Nombre: **_Portillo Marcelo_** 
 
@@ -45,3 +45,9 @@ datos según la legislación vigente
 · Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de
 software.
 -->
+
+# 2-Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la
+Profesión.
+
+El Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC) es una entidad relevante para los profesionales de la informática en Córdoba. Este consejo tiene la función de regular y matricular a los profesionales que trabajan en el campo de las ciencias informáticas, garantizando que cumplen con los estándares de calidad y ética profesional necesarios. Para nuestra empresa de desarrollo de software que brindará servicio en Córdoba, la matriculación en el CPCIPC puede ser relevante para ciertos roles, especialmente aquellos que realizan actividades directamente relacionadas con las ciencias informáticas. A continuación se detalla cómo se relaciona cada rol de nuestros integrantes con el CPCIPC:
+
