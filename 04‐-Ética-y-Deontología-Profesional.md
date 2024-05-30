@@ -3,13 +3,11 @@ Empleados) y si tendrán un contrato con que cláusulas. -->
 
 # Definición del Grupo: 
 
-1- **CEO** (Director Ejecutivo): Nombre: **Marcelo**
-
+1- **CEO** (Director Ejecutivo): Nombre: **Marcelo**>
     Responsabilidades: Liderar la visión y estrategia global de la empresa, tomar decisiones clave, representar 
     a la empresa ante los accionistas y otras partes interesadas.
 
 2- **COO** (Chief Operating Officer): Nombre: **Lucas**
-
     Responsable de las operaciones diarias de la empresa.
 
 <!-- Socio (Partner)
@@ -19,26 +17,21 @@ Empleados) y si tendrán un contrato con que cláusulas. -->
     finanzas). -->
 
 3- **Lead Developer** (Desarrollador Líder): Nombre: **Julio**
-
     Responsabilidades: Liderar el equipo de desarrollo, coordinar el desarrollo del software, garantizar la 
     calidad del código y el cumplimiento de los plazos.
 
 4- **Developer** (Desarrolladores): Nombre: **Alan**
-
     Responsabilidades: Escribir y mantener el código, trabajar en las funcionalidades del software, colaborar 
     con el equipo para resolver problemas técnicos.
 
 5- **QA Engineer** (Ingeniero de Calidad): Nombre: **Gustavo**
-
     Responsabilidades: Realizar pruebas de software, asegurar que el producto final cumpla con los estándares 
     de calidad.
 
 6- **Database Administrator** (Administrador de Base de Datos): Nombre: **Fernando**
-
     Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar la integridad y seguridad 
     de los datos, realizar copias de seguridad y recuperación de datos, optimizar el rendimiento de la base de 
     datos.
 
-7-  **UI/UX Designer**: Nombre: **Juan**
-
+7-  **UI/UX Designer**: Nombre: **Juan*** 
    Diseña la interfaz y experiencia de usuario del software.
