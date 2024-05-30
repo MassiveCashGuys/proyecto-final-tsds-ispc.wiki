@@ -3,9 +3,9 @@ Empleados) y si tendrán un contrato con que cláusulas. -->
 
 # Definición del Grupo: 
 
-1- **CEO** (Director Ejecutivo): Nombre: **Marcelo**>
-    Responsabilidades: Liderar la visión y estrategia global de la empresa, tomar decisiones clave, representar 
-    a la empresa ante los accionistas y otras partes interesadas.
+1- **CEO** (Director Ejecutivo): Nombre: **Marcelo**
+
+Responsabilidades: Liderar la visión y estrategia global de la empresa, tomar decisiones clave, representar a la empresa ante los accionistas y otras partes interesadas.
 
 2- **COO** (Chief Operating Officer): Nombre: **Lucas**
     Responsable de las operaciones diarias de la empresa.
