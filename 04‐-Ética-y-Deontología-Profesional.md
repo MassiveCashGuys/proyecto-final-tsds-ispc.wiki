@@ -7,7 +7,7 @@ Empleados) y si tendrán un contrato con que cláusulas. -->
 
 Responsabilidades: Liderar la visión y estrategia global de la empresa, tomar decisiones clave, representar a la empresa ante los accionistas y otras partes interesadas.
 
-2- **COO** (Chief Operating Officer): Nombre: **Lucas**
+2- **COO** (Chief Operating Officer): Nombre: **_Quiroga Lucas_**
 
 Responsable de las operaciones diarias de la empresa.
 
@@ -17,22 +17,22 @@ Responsable de las operaciones diarias de la empresa.
     supervisar áreas específicas de la empresa según su experiencia (por ejemplo, tecnología, operaciones, 
     finanzas). -->
 
-3- **Lead Developer** (Desarrollador Líder): Nombre: **Julio**
+3- **Lead Developer** (Desarrollador Líder): Nombre: **_Martín Julio_**
 
 Responsabilidades: Liderar el equipo de desarrollo, coordinar el desarrollo del software, garantizar la calidad del código y el cumplimiento de los plazos.
 
-4- **Developer** (Desarrolladores): Nombre: **Alan**
+4- **Developer** (Desarrolladores): Nombre: **_Marini Alan_**
 
 Responsabilidades: Escribir y mantener el código, trabajar en las funcionalidades del software, colaborar con el equipo para resolver problemas técnicos.
 
-5- **QA Engineer** (Ingeniero de Calidad): Nombre: **Gustavo**
+5- **QA Engineer** (Ingeniero de Calidad): Nombre: **_Olmos Gustavo_**
 
 Responsabilidades: Realizar pruebas de software, asegurar que el producto final cumpla con los estándares de calidad.
 
-6- **Database Administrator** (Administrador de Base de Datos): Nombre: **Fernando**
+6- **Database Administrator** (Administrador de Base de Datos): Nombre: **_Quinteros Fernando_**
 
 Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar la integridad y seguridad de los datos, realizar copias de seguridad y recuperación de datos, optimizar el rendimiento de la base de datos.
 
-7-  **UI/UX Designer**: Nombre: **Juan**
+7-  **UI/UX Designer**: Nombre: **_Villareal Juan_**
 
 Diseña la interfaz y experiencia de usuario del software.
