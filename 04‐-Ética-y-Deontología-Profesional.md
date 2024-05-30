@@ -3,7 +3,7 @@ Empleados) y si tendrán un contrato con que cláusulas. -->
 
 # Definición del Grupo: 
 
-1- **CEO** (Director Ejecutivo): Nombre: **Marcelo**
+1- **CEO** (Director Ejecutivo): Nombre: **_Portillo Marcelo_** 
 
 Responsabilidades: Liderar la visión y estrategia global de la empresa, tomar decisiones clave, representar a la empresa ante los accionistas y otras partes interesadas.
 
@@ -33,6 +33,6 @@ Responsabilidades: Realizar pruebas de software, asegurar que el producto final 
 
 Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar la integridad y seguridad de los datos, realizar copias de seguridad y recuperación de datos, optimizar el rendimiento de la base de datos.
 
-7-  **UI/UX Designer**: Nombre: **Juan***
+7-  **UI/UX Designer**: Nombre: **Juan**
 
 Diseña la interfaz y experiencia de usuario del software.
