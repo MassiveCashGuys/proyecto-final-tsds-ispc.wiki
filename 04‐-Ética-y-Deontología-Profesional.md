@@ -1,6 +1,7 @@
 <!-- TAREA: Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,
 Empleados) y si tendrán un contrato con que cláusulas. -->
 
+***
 # 1-Definición del Grupo: 
 
 1- **CEO** (Director Ejecutivo): Nombre: **_Portillo Marcelo_** 
@@ -37,6 +38,26 @@ Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar
 
 Diseña la interfaz y experiencia de usuario del software.
 
+# 2-Contrato: <!-- ESTA MUY BUENO DEFINIDO, PERO TENEMOS QUE ADAPTARLO A NUESTRA EMPRESA!!! -->
+
+Cada empleado firmará un contrato de trabajo que incluirá las siguientes cláusulas:
+
+* Confidencialidad: Los empleados se comprometen a no divulgar información confidencial de la empresa ni de sus clientes. Protección de secretos comerciales y datos sensibles.
+
+* Propiedad Intelectual: Todos los desarrollos, códigos y proyectos realizados durante el empleo son propiedad de ARGBroker Tech S.A. Cesión de derechos de autor y patentes a la empresa.
+
+* Cumplimiento Normativo: Obligación de cumplir con todas las leyes y regulaciones aplicables, incluyendo leyes de protección de datos y propiedad intelectual. Adherencia a las políticas internas de la empresa.
+
+* No Competencia: Restricción para trabajar en proyectos similares o competidores durante el empleo y por un periodo específico después de la terminación del contrato. Definición del ámbito geográfico y temporal de la cláusula de no competencia.
+
+* Remuneración y Beneficios: Nuestros Empleados gozarán de un salario según establece la ley y acorde a su función dentro de la empresa. Los contratos serán de prestación de servicios, requiriendo presentar Factura mensualmente. Se renovarán cada seis meses, si la empresa lo considera oportuno.
+
+* Duración y Terminación: El ingresante permanecerá solo un mes en período de prueba. Los contratos serán de prestación de servicios, requiriendo presentar Factura mensualmente. Se renovarán cada seis meses, si la empresa lo considera oportuno. La empresa posee la posibilidad de rescindir cualquier contrato en el momento que considere oportuno o debido a incumplimientos contractuales.
+
+* Responsabilidades y Deberes: El empleado debe ser responsable de las obligaciones del rol específico que ocupa, teniendo la obligación de cumplir con las políticas de la empresa y realizar las tareas asignadas de manera eficiente y profesional.
+
+* Matriculación: quienes ocuparan puestos informáticos, tales como: Lead Developer (Martín Julio), Developer (Marini Alan), QA Engineer (Olmos Gustavo) y de Database Administrator (Quinteros Fernando), deberán matricularse en el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC) en un lapso no mayor a 15 días.
+
 <!-- 
 · Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la
 Profesión.
@@ -45,8 +66,8 @@ datos según la legislación vigente
 · Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de
 software.
 -->
-
-# 2-Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la profesión.
+***
+# 3-Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la profesión.
 
 El Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC) es una entidad relevante para los profesionales de la informática en Córdoba. Este consejo tiene la función de regular y matricular a los profesionales que trabajan en el campo de las ciencias informáticas, garantizando que cumplen con los estándares de calidad y ética profesional necesarios. Para nuestra empresa de desarrollo de software que brindará servicio en Córdoba, la matriculación en el CPCIPC puede ser relevante para ciertos roles, especialmente aquellos que realizan actividades directamente relacionadas con las ciencias informáticas. A continuación se detalla cómo se relaciona cada rol de nuestros integrantes con el CPCIPC:
 
@@ -79,3 +100,22 @@ Requiere matriculación en el CPCIPC: El administrador de bases de datos debe ma
 No requiere matriculación específica en el CPCIPC: Aunque el diseño de UI/UX es una parte importante del desarrollo de software, este rol no necesariamente requiere matriculación en el CPCIPC, ya que se enfoca más en el diseño gráfico y la experiencia del usuario que en las ciencias informáticas puras.
 
 En resumen, para nuestra empresa de desarrollo de software en Córdoba, la mayoría de los roles técnicos (desarrolladores, QA, administradores de bases de datos) deben matricularse en el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC). Esto asegura que los profesionales cumplen con los estándares y regulaciones necesarias para ejercer sus funciones legalmente y con la debida calidad y ética profesional.
+
+# 4- Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente:
+
+En Argentina, el almacenamiento y manejo de información, especialmente datos personales, está regulado principalmente por la Ley de Protección de Datos Personales (Ley 25.326). Esta ley establece los requisitos y obligaciones que deben cumplir tanto el código programado como las bases de datos para asegurar la protección de los datos personales. 
+
+Para cumplir con estos requisitos y obligaciones, nuestra empresa implementará las siguientes acciones:
+
+1- Recopilación de Consentimiento: Obtener y registrar el consentimiento explícito de los usuarios antes de procesar sus datos personales.
+2- Minimización de Datos: Programar el sistema para recolectar únicamente los datos necesarios para la finalidad específica.
+3- Exactitud y Actualización de Datos: Establecer procesos para la verificación y actualización regular de los datos personales almacenados.
+4- Medidas de Seguridad: Implementar cifrado, autenticación, control de acceso y monitoreo para proteger los datos contra accesos no autorizados o violaciones.
+5- Registro y Auditoría: Mantener un registro detallado de todas las operaciones realizadas sobre los datos personales y habilitar auditorías periódicas.
+6- Interfaces para Derechos de los Titulares: Proveer herramientas e interfaces para que los usuarios puedan ejercer sus derechos de acceso, rectificación y supresión de sus datos.
+7- Confidencialidad: Asegurar que todas las personas que tengan acceso a los datos firmen acuerdos de confidencialidad y reciban capacitación sobre la protección de datos. (Ya lo definimos en los contratos).
+8- Inscripción en el Registro Nacional: Inscribir las bases de datos en el Registro Nacional de Bases de Datos, administrado por la Agencia de Acceso a la Información Pública (AAIP) que supervisa y garantiza el cumplimiento de la Ley de Protección de Datos Personales (Ley 25.326).
+
+# 5- Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
+
+
