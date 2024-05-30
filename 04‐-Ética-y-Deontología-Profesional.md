@@ -36,3 +36,12 @@ Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar
 7-  **UI/UX Designer**: Nombre: **_Villareal Juan_**
 
 Diseña la interfaz y experiencia de usuario del software.
+
+<!-- 
+· Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la
+Profesión.
+· Describir que requerimientos deben cumplir el código programado y las bases de
+datos según la legislación vigente
+· Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de
+software.
+-->
