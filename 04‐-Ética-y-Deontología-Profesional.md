@@ -108,14 +108,41 @@ En Argentina, el almacenamiento y manejo de información, especialmente datos pe
 Para cumplir con estos requisitos y obligaciones, nuestra empresa implementará las siguientes acciones:
 
 1- Recopilación de Consentimiento: Obtener y registrar el consentimiento explícito de los usuarios antes de procesar sus datos personales.
+
 2- Minimización de Datos: Programar el sistema para recolectar únicamente los datos necesarios para la finalidad específica.
+
 3- Exactitud y Actualización de Datos: Establecer procesos para la verificación y actualización regular de los datos personales almacenados.
+
 4- Medidas de Seguridad: Implementar cifrado, autenticación, control de acceso y monitoreo para proteger los datos contra accesos no autorizados o violaciones.
+
 5- Registro y Auditoría: Mantener un registro detallado de todas las operaciones realizadas sobre los datos personales y habilitar auditorías periódicas.
+
 6- Interfaces para Derechos de los Titulares: Proveer herramientas e interfaces para que los usuarios puedan ejercer sus derechos de acceso, rectificación y supresión de sus datos.
+
 7- Confidencialidad: Asegurar que todas las personas que tengan acceso a los datos firmen acuerdos de confidencialidad y reciban capacitación sobre la protección de datos. (Ya lo definimos en los contratos).
+
 8- Inscripción en el Registro Nacional: Inscribir las bases de datos en el Registro Nacional de Bases de Datos, administrado por la Agencia de Acceso a la Información Pública (AAIP) que supervisa y garantiza el cumplimiento de la Ley de Protección de Datos Personales (Ley 25.326).
 
-# 5- Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
+***
+# 5- Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software:
+
+Para que nuestra empresa sea parte del Registro Nacional de Software debemos:
+
+* Reunir Requisitos: Debemos tener todos los documentos necesarios, que por lo general incluyen la documentación legal de la empresa, como el CUIT (Clave Única de Identificación Tributaria), estatutos sociales, poderes de representación, entre otros.
+
+* Acceder al Sistema: Ingresar al sitio web del Registro Nacional de Software de Argentina. Allí encontraremos el sistema en línea donde podremos iniciar el proceso de registro.
+
+* Crear una Cuenta: Crear una cuenta en el sistema proporcionando la información solicitada.
+
+* Completar Formularios: Completar los formularios requeridos con la información de nuestra empresa, incluyendo datos de contacto, información legal y otros detalles específicos.
+
+* Adjuntar Documentación: Escanear y adjuntar todos los documentos necesarios según las instrucciones del sistema. Debemos asegurarnos de que los documentos estén en formato adecuado y cumpliendo con los requisitos establecidos.
+
+* Pagar Tasas: Es posible que se requiera el pago de tasas administrativas para procesar el registro. Debemos asegurarnos de revisar los detalles de pago y realizarlo según lo indicado.
+
+* Revisión y Aprobación: Una vez que hayamos enviado toda la documentación y realizado el pago, el organismo encargado revisará nuestra solicitud. Este proceso puede demorar un tiempo variable dependiendo de la carga de trabajo del registro.
+
+* Obtención del Certificado: Si nuestra solicitud es aprobada, recibiremos un certificado de registro que acredita que nuestra empresa está registrada en el Registro Nacional de Software.
+
 
 
