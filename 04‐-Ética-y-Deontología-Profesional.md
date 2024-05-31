@@ -1,7 +1,9 @@
 <!-- TAREA: Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,
 Empleados) y si tendrán un contrato con que cláusulas. -->
 
-***
+<!-- NO BORRAR los ***! SON SEPARADORES DE SECCIONES 🤔😂 -->
+
+*** 
 # 1-Definición del Grupo: 
 
 1- **CEO** (Director Ejecutivo): Nombre: **_Portillo Marcelo_** 
@@ -38,6 +40,7 @@ Responsabilidades: Diseñar, implementar y mantener las bases de datos, asegurar
 
 Diseña la interfaz y experiencia de usuario del software.
 
+*** 
 # 2-Contrato: <!-- ESTA MUY BUENO DEFINIDO, PERO TENEMOS QUE ADAPTARLO A NUESTRA EMPRESA!!! -->
 
 Cada empleado firmará un contrato de trabajo que incluirá las siguientes cláusulas:
@@ -58,14 +61,6 @@ Cada empleado firmará un contrato de trabajo que incluirá las siguientes cláu
 
 * Matriculación: quienes ocuparan puestos informáticos, tales como: Lead Developer (Martín Julio), Developer (Marini Alan), QA Engineer (Olmos Gustavo) y de Database Administrator (Quinteros Fernando), deberán matricularse en el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC) en un lapso no mayor a 15 días.
 
-<!-- 
-· Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la
-Profesión.
-· Describir que requerimientos deben cumplir el código programado y las bases de
-datos según la legislación vigente
-· Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de
-software.
--->
 ***
 # 3-Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la profesión.
 
@@ -101,6 +96,7 @@ No requiere matriculación específica en el CPCIPC: Aunque el diseño de UI/UX 
 
 En resumen, para nuestra empresa de desarrollo de software en Córdoba, la mayoría de los roles técnicos (desarrolladores, QA, administradores de bases de datos) deben matricularse en el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC). Esto asegura que los profesionales cumplen con los estándares y regulaciones necesarias para ejercer sus funciones legalmente y con la debida calidad y ética profesional.
 
+*** 
 # 4- Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente:
 
 En Argentina, el almacenamiento y manejo de información, especialmente datos personales, está regulado principalmente por la Ley de Protección de Datos Personales (Ley 25.326). Esta ley establece los requisitos y obligaciones que deben cumplir tanto el código programado como las bases de datos para asegurar la protección de los datos personales. 
@@ -123,7 +119,7 @@ Para cumplir con estos requisitos y obligaciones, nuestra empresa implementará 
 
 8- Inscripción en el Registro Nacional: Inscribir las bases de datos en el Registro Nacional de Bases de Datos, administrado por la Agencia de Acceso a la Información Pública (AAIP) que supervisa y garantiza el cumplimiento de la Ley de Protección de Datos Personales (Ley 25.326).
 
-***
+*** 
 # 5- Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software:
 
 Para que nuestra empresa sea parte del Registro Nacional de Software debemos:
