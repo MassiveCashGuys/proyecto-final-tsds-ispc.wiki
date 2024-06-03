@@ -190,16 +190,63 @@ Ley de Propiedad Intelectual (Ley N° 11.723): Protege los derechos de autor sob
 Código Penal Argentino, Artículo 172: Penaliza la defraudación, que puede aplicarse al uso indebido del código.
 Ley Provincial N° 9450: Regula el ejercicio profesional y las sanciones por infracciones éticas.
 
-# 10- Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, ¿qué instrumento legal respalda a ARGBroker?
+# 10- Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, ¿Qué instrumento legal respalda a ARGBroker?
+
 La protección internacional de los derechos de autor sobre el software puede ser gestionada mediante tratados y convenios internacionales.
+
 Protección Internacional:
+
 Convenio de Berna: Proporciona protección a las obras literarias y artísticas (incluyendo software) en todos los países miembros.
+
 WIPO (World Intellectual Property Organization): La Organización Mundial de la Propiedad Intelectual puede ser un recurso para proteger y reclamar los derechos de propiedad intelectual a nivel internacional.
+
 DMCA (Digital Millennium Copyright Act, USA): En Estados Unidos, se pueden realizar reclamos bajo esta ley para retirar contenido que infrinja derechos de autor en plataformas digitales.
+
 Acciones Legales Internacionales: ARGBroker puede contratar abogados especializados en propiedad intelectual para iniciar acciones legales en otros países.
 
 Referencias Legales:
 Convenio de Berna para la Protección de las Obras Literarias y Artísticas: Asegura que los derechos de autor de las obras se respeten en los países signatarios.
 WIPO: Ofrece mecanismos de resolución de disputas y apoyo en la protección de derechos de propiedad intelectual a nivel internacional.
 
-<!-- terminar de revisar el 9 y el 10 -->
+# 11- Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
+
+En Argentina, la Ley de Protección de Datos Personales (Ley N° 25.326) respalda a ARGBroker en caso de adulteración de su base de datos. Esta ley establece los principios y regulaciones para el tratamiento de datos personales y proporciona medidas de seguridad y protección de datos. Si se produce una adulteración de la base de datos a nivel nacional, ARGBroker puede invocar esta ley para tomar acciones legales contra los responsables y buscar reparación por cualquier daño causado.
+
+# 12- Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
+
+A nivel internacional, ARGBroker puede invocar acuerdos y convenciones internacionales relacionados con la protección de datos y la seguridad cibernética. El Reglamento General de Protección de Datos (GDPR) de la Unión Europea establece estándares de protección de datos y derechos de privacidad que pueden aplicarse a ciudadanos europeos cuyos datos estén en la base de datos de ARGBroker, incluso si la empresa no está ubicada en la UE.
+Además, tratados internacionales sobre delitos informáticos y ciberseguridad pueden proporcionar bases legales para emprender acciones legales contra los perpetradores de la adulteración de datos a nivel internacional.
+
+# 13- Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
+
+El instrumento legal al que se acude es el marco normativo laboral y, específicamente, el contrato de trabajo y la legislación laboral vigente en Argentina. Quienes tienen la responsabilidad de tomar medidas al respecto son los empleadores, representantes legales de ARGBroker, o el departamento de recursos humanos de la empresa.
+
+Acciones a tomar:
+
+* Investigación Interna: Se puede iniciar una investigación interna para determinar la naturaleza y la gravedad de la negligencia por parte de los programadores.
+
+* Procedimientos Disciplinarios: Si se determina que ha ocurrido negligencia, la empresa puede aplicar procedimientos disciplinarios, que pueden incluir advertencias, suspensiones o, en casos graves, terminación del contrato laboral.
+
+* Correcciones y Capacitación: Además de tomar medidas disciplinarias, la empresa puede implementar programas de capacitación y mejora continua para prevenir futuras negligencias y mejorar la calidad del trabajo.
+
+* Cumplimiento Legal: Es importante que todas las acciones tomadas estén en conformidad con la legislación laboral vigente y los términos establecidos en los contratos de trabajo.
+
+**Leyes Laborales Federales en Argentina:**
+* Ley de Contrato de Trabajo (LCT) (Ley Nº 20.744)
+* Ley de Riesgos del Trabajo (LRT) (Ley Nº 24.557)
+* Ley Nacional de Empleo (Ley Nº 24.013)
+
+**Leyes Laborales Provinciales en Córdoba:**
+* Ley de Empleo Público Provincial (Ley N° 10.430)
+* Ley de Contrato de Trabajo para el Personal de la Administración Pública Provincial (Ley Nº 9.579)
+* Ley de Riesgos del Trabajo de la Provincia de Córdoba (Ley Nº 9.116)
+
+# 14- Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+
+Desde el punto de vista de la empresa, es esencial abordar el reemplazo por otro proveedor con profesionalismo y ética en todas las interacciones.
+
+Ante el Cliente, la comunicación debe ser clara y transparente, explicando los motivos del cambio y ofreciendo asistencia durante la transición para garantizar una experiencia sin problemas. Es crucial mostrar respeto por la decisión del cliente y reafirmar el compromiso de la empresa con su satisfacción.
+
+Internamente, se debe coordinar con los equipos relevantes para garantizar una transición ordenada. Brindar apoyo al nuevo proveedor facilita su integración y promueve una cultura de colaboración entre los empleados durante todo el proceso.
+
+Después del cambio, es importante realizar una evaluación interna para identificar áreas de mejora y utilizar la experiencia para fortalecer los procesos internos y mejorar las relaciones con los clientes en el futuro.
