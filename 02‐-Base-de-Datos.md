@@ -7,6 +7,8 @@ Portafolios - Panel del usuario donde puede ver el estado actual de sus acciones
 Detalle_Portafolio - Detalla cada movimiento realizado en el portafolio del usuario
 Transacciones - Corresponde a la operación de compra o venta del usuario
 
+***
+
 2_ Definir los atributos para cada entidad
 Atributos de las entidades
 
@@ -62,6 +64,8 @@ B. nombre
 B. pais
 B. ingresos_anuales
 
+***
+
 3_ Establecer las relaciones entre las entidades identificadas
 La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
 La tabla Inversor tiene una relacion 1 a 1 con la tabla User
@@ -75,6 +79,7 @@ La tabla TipoTransaccion tiene una relacion 1 a 1 con la tabla Transaccion
 La tabla Empresa tiene una relacion M a 1 con la tabla Acciones
 La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
 
+***
 
 4_ Proceso de Normalización de la base de datos
 Aplicamos el proceso de normalización de nuestra base de datos.
@@ -113,8 +118,12 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 * Tipo de Transaccion 
 * Empresa
 
+***
+
 5_ Crear el modelo relacional resultante de la normalización
 
 ![BASE DE DATOS NORMALIZADA](https://i.postimg.cc/L5VX7QHY/336270259-598c5a40-b234-44d5-8632-f6dc282e7368.png)
+
+***
 
 6_ Documentar el diseño de la base de datos
