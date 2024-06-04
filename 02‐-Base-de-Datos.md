@@ -1,3 +1,81 @@
+1_ Identificar las entidades principales del sistema
+Las principales entidades del sistema son:
+
+Inversor - Corresponde a los usuarios que utilizan la aplicación
+Acciones - Representa la cotización de las acciones disponibles para la compra-venta en el mercado
+Portafolios - Panel del usuario donde puede ver el estado actual de sus acciones
+Detalle_Portafolio - Detalla cada movimiento realizado en el portafolio del usuario
+Transacciones - Corresponde a la operación de compra o venta del usuario
+
+2_ Definir los atributos para cada entidad
+Atributos de las entidades
+
+Inversor:
+A. tipo_de_documento
+B. numero_documento (PK)
+C. nombre
+D. apellido
+E. email
+F. contraseña
+G. saldo_inicial
+acciones:
+A. id_accion (PK)
+B. id_empresa (FK)
+C. nombre_empresa
+D. símbolo
+E. ultimo_Operando
+F. cantidad_Compra_diaria
+G. precio_Compra_actual
+H. precio_Venta_actual
+I. cantidad_Venta_diaria
+J. apertura
+K. mínimo_diario
+L. máximo_diario
+M. ultimo_Cierre
+Portafolios:
+A. id_Portafolio (PK)
+B. id_Inversor (FK)
+C. total_Invertido
+D. saldo_Cuenta
+E. ganancia_total
+F. perdida_total
+DetallePortafolio:
+A. id_Detalle_Portfolio (PK)
+B. id_Portafolio (FK)
+C. id_Acción (FK)
+D. cantidad_comprada
+E. monto_invertido
+F. ganancia_accion
+G. perdida_accion
+Transacciones:
+A. id_Transaccion (PK)
+B. id_Inversor (FK)
+C. id_Acción (FK)
+D. tipo transacción
+E. cantidad
+F. precio
+G. fecha_hora
+H. comisión
+empresas:
+A. cuit (PK)
+B. nombre
+B. pais
+B. ingresos_anuales
+
+3_ Establecer las relaciones entre las entidades identificadas
+La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
+La tabla Inversor tiene una relacion 1 a 1 con la tabla User
+la tabla User tiene una relacion 1 a 1 con la tabla Perfil
+La tabla Perfil tiene una relacion 1 a 1 con la tabla Permiso
+La tabla Inversor tiene una relacion 1 a 1 con la tabla Portafolio
+La tabla Portafolio tiene una relacion 1 a M con la tabla DetallePortafolio
+la tabla Inversor tiene una relacion 1 a 1 con la tabla Transaccion
+la tabla Transaccion tiene una relacion 1 a 1 con la tabla Accion
+La tabla TipoTransaccion tiene una relacion 1 a 1 con la tabla Transaccion
+La tabla Empresa tiene una relacion M a 1 con la tabla Acciones
+La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
+
+
 4_ Proceso de Normalización de la base de datos
 Aplicamos el proceso de normalización de nuestra base de datos.
 
@@ -34,3 +112,8 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 * Accion 
 * Tipo de Transaccion 
 * Empresa
+
+5_ Crear el modelo relacional resultante de la normalización
+![](https://files.fm/u/v2vu9p2wg3)
+
+6_ Documentar el diseño de la base de datos
