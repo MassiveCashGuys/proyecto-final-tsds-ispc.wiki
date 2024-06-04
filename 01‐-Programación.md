@@ -22,27 +22,27 @@ Métodos:
 ***
 
 **Clase: TipoInversor**
---------------------------
+
 Atributos:
 - id_tipo_inversor
 - nombre
---------------------------
+
 Métodos:
 * editar_nombre()
---------------------------
+***
 
 Clase: TipoDocumento
---------------------------
+
 Atributos:
 - id_tipo_documento
 - nombre
---------------------------
+
 Métodos: 
 * editar_nombre()
---------------------------
+***
 
 Clase: Transaccion
---------------------------
+
 Atributos:
 - id_transaccion
 - fecha_hora
@@ -53,75 +53,75 @@ Atributos:
 - Accion_id_accion
 - Inversor_cuit
 - Tipotransaccion_id_Tipo_transaccion 
---------------------------
+
 Métodos: 
 * crear_transaccion()
---------------------------
+***
 
 
 Clase: TipoTransaccion
---------------------------
+
 Atributos:
 - id_tipo_transaccion
 - nombre
---------------------------
+
 Métodos: 
-editar_nombre()
---------------------------
+* editar_nombre()
+***
 
 Clase: User
---------------------------
+
 Atributos:
 - user
 - contrasena
 - perfil_id_perfil
---------------------------
+
 Métodos: 
-crear_usuario()
-login()
-logout()
-recuperar_contrasena()
---------------------------
+* crear_usuario()
+* login()
+* logout()
+* recuperar_contrasena()
+***
 
 Clase: Perfil
---------------------------
+
 Atributos:
 - id_perfil
 - nombre
 - permiso_id_permiso
---------------------------
+
 Métodos: 
-editar_nombre()
---------------------------
+* editar_nombre()
+***
 
 Clase: Permiso
---------------------------
+
 Atributos:
 - id_permiso
 - nombre
---------------------------
+
 Métodos: 
-editar_nombre()
---------------------------
+* editar_nombre()
+***
 
 Clase: Portafolio
------------------------
+
 Atributos:
 - id_portafolio
 - ganancia_total
 - saldo_cuenta
 - perdida_total
------------------------
+
 Métodos: 
-Calcular_total_ invertido()
-Listar_cantidad_de_acciones _compradas()
-Calcular_ganancia()
-Calcular_perdida()
------------------------
+* Calcular_total_ invertido()
+* Listar_cantidad_de_acciones _compradas()
+* Calcular_ganancia()
+* Calcular_perdida()
+***
 
 
 Clase: DetallePortafolio
---------------------------
+
 Atributos:
 - id_detalle_portafolio
 - cantidad_acciones_compradas
@@ -131,17 +131,17 @@ Atributos:
 - ganancia
 - portafolio_id_portafolio
 - accion_id_accion
---------------------------
+
 Métodos: 
-calcular_ganancia()
-calcular_perdida()
-cargar_datos_de_accion()
---------------------------
+* calcular_ganancia()
+* calcular_perdida()
+* cargar_datos_de_accion()
+***
 
 
 
 Clase: Accion
---------------------------
+
 Atributos:
 - id_accion
 - simbolo
@@ -154,20 +154,20 @@ Atributos:
 - maximo_diario
 - ultimo_cierre
 - empresa_cuit
---------------------------
+
 Métodos: 
-Listar acciones()
---------------------------
+* Listar acciones()
+***
 
 
 
 Clase: Empresa
---------------------------
+
 Atributos:
 - cuit
 - nombre
 - razon_social
 - empresacol
---------------------------
+***
 
 
