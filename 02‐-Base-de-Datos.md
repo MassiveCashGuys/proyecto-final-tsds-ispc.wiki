@@ -9,7 +9,7 @@ Transacciones - Corresponde a la operación de compra o venta del usuario
 
 ***
 
-2_ Definir los atributos para cada entidad
+# 2_ Definir los atributos para cada entidad
 Atributos de las entidades
 
 Inversor:
@@ -66,7 +66,7 @@ B. ingresos_anuales
 
 ***
 
-3_ Establecer las relaciones entre las entidades identificadas
+# 3_ Establecer las relaciones entre las entidades identificadas
 La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
 La tabla Inversor tiene una relacion 1 a 1 con la tabla User
 la tabla User tiene una relacion 1 a 1 con la tabla Perfil
@@ -81,7 +81,7 @@ La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
 
 ***
 
-4_ Proceso de Normalización de la base de datos
+# 4_ Proceso de Normalización de la base de datos
 Aplicamos el proceso de normalización de nuestra base de datos.
 
 Primera forma normal (1FN): En este proceso identificamos las principales entidades del sistema y establecimos las claves primarias y nos aseguramos de que no existan valores repetidos ni redundantes.
@@ -120,10 +120,10 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 
 ***
 
-5_ Crear el modelo relacional resultante de la normalización
+# 5_ Crear el modelo relacional resultante de la normalización
 
 ![BASE DE DATOS NORMALIZADA](https://i.postimg.cc/L5VX7QHY/336270259-598c5a40-b234-44d5-8632-f6dc282e7368.png)
 
 ***
 
-6_ Documentar el diseño de la base de datos
+# 6_ Documentar el diseño de la base de datos
