@@ -1,4 +1,5 @@
 # Bienvenidos a nuestro proyecto. 
+![Nuestro Logo](https://i.postimg.cc/VsFn2DZW/Whats-App-Image-2024-06-03-at-22-58-01.jpg)
 
 ## Secciones:
 
