@@ -133,7 +133,7 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 
 # 6_ Documentar el diseño de la base de datos
 
-Descripción de las Tablas
+**Descripción de las Tablas**
 
 *Inversor
 
