@@ -1,4 +1,4 @@
-1_ Identificar las entidades principales del sistema
+# 1_ Identificar las entidades principales del sistema
 Las principales entidades del sistema son:
 
 Inversor - Corresponde a los usuarios que utilizan la aplicación
