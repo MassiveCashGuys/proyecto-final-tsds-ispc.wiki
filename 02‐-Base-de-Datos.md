@@ -1,18 +1,18 @@
 # 1_ Identificar las entidades principales del sistema
 Las principales entidades del sistema son:
 
-* Inversor - Corresponde a los usuarios que utilizan la aplicación
-* Acciones - Representa la cotización de las acciones disponibles para la compra-venta en el mercado
-* Portafolios - Panel del usuario donde puede ver el estado actual de sus acciones
-* DetallePortafolio - Detalla cada movimiento realizado en el portafolio del usuario
-* Transacciones - Corresponde a la operación de compra o venta del usuario
+* ** Inversor** - Corresponde a los usuarios que utilizan la aplicación
+* **Acciones** - Representa la cotización de las acciones disponibles para la compra-venta en el mercado
+* **Portafolios** - Panel del usuario donde puede ver el estado actual de sus acciones
+* **DetallePortafolio** - Detalla cada movimiento realizado en el portafolio del usuario
+* **Transacciones** - Corresponde a la operación de compra o venta del usuario
 
 ***
 
 # 2_ Definir los atributos para cada entidad
 Atributos de las entidades
 
-Inversor:
+**Inversor:**
 * A. Tipo_Documento
 * B. Numero_Documento (PK)
 * C. nombre
@@ -20,7 +20,8 @@ Inversor:
 * E. email
 * F. contraseña
 * G. Saldo_Inicial
-* acciones:
+
+**Acciones:**
 * A. id_accion (PK)
 * B. id_empresa (FK)
 * C. nombre_empresa
@@ -34,14 +35,16 @@ Inversor:
 * K. mínimo_diario
 * L. máximo_diario
 * M. ultimo_Cierre
-* Portafolios:
+
+**Portafolios:**
 * A. id_Portafolio (PK)
 * B. id_Inversor (FK)
 * C. total_Invertido
 * D. saldo_Cuenta
 * E. ganancia_total
 * F. perdida_total
-* DetallePortafolio:
+
+**DetallePortafolio:**
 * A. id_Detalle_Portfolio (PK)
 * B. id_Portafolio (FK)
 * C. id_Acción (FK)
@@ -49,7 +52,8 @@ Inversor:
 * E. monto_invertido
 * F. ganancia_accion
 * G. perdida_accion
-* Transacciones:
+
+**Transacciones:**
 * A. id_Transaccion (PK)
 * B. id_Inversor (FK)
 * C. id_Acción (FK)
@@ -58,7 +62,8 @@ Inversor:
 * F. precio
 * G. fecha_hora
 * H. comisión
-* empresas:
+
+**Empresa:**
 * A. cuit (PK)
 * B. nombre
 * B. pais
