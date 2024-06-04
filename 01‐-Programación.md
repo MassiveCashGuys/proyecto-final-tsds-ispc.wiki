@@ -1,11 +1,11 @@
 ***
 Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se solicita:
-***
+
 # 1- Identificar las clases del sistema, atributos y métodos.
 
-Clase: Inversor
----------------------------------
-### Atributos:
+**Clase: Inversor**
+
+Atributos:
 - id_tipo_documento
 - cuit
 - nro_documento
@@ -15,35 +15,35 @@ Clase: Inversor
 - Portfolio_id_portafolio
 - User_user
 - Tipoinversor_id_tipo_inversor
----------------------------------
-### Métodos:
+
+Métodos:
 * crear_inversor()
 * modificar_inversor()
----------------------------------
+***
 
-Clase: TipoInversor
+**Clase: TipoInversor**
 --------------------------
-### Atributos:
+Atributos:
 - id_tipo_inversor
 - nombre
 --------------------------
-### Métodos:
+Métodos:
 * editar_nombre()
 --------------------------
 
 Clase: TipoDocumento
 --------------------------
-### Atributos:
+Atributos:
 - id_tipo_documento
 - nombre
 --------------------------
-### Métodos: 
+Métodos: 
 * editar_nombre()
 --------------------------
 
 Clase: Transaccion
 --------------------------
-### Atributos:
+Atributos:
 - id_transaccion
 - fecha_hora
 - cantidad_acciones
@@ -54,29 +54,29 @@ Clase: Transaccion
 - Inversor_cuit
 - Tipotransaccion_id_Tipo_transaccion 
 --------------------------
-### Métodos: 
+Métodos: 
 * crear_transaccion()
 --------------------------
 
 
 Clase: TipoTransaccion
 --------------------------
-### Atributos:
+Atributos:
 - id_tipo_transaccion
 - nombre
 --------------------------
-### Métodos: 
+Métodos: 
 editar_nombre()
 --------------------------
 
 Clase: User
 --------------------------
-### Atributos:
+Atributos:
 - user
 - contrasena
 - perfil_id_perfil
 --------------------------
-### Métodos: 
+Métodos: 
 crear_usuario()
 login()
 logout()
@@ -85,34 +85,34 @@ recuperar_contrasena()
 
 Clase: Perfil
 --------------------------
-### Atributos:
+Atributos:
 - id_perfil
 - nombre
 - permiso_id_permiso
 --------------------------
-### Métodos: 
+Métodos: 
 editar_nombre()
 --------------------------
 
 Clase: Permiso
 --------------------------
-### Atributos:
+Atributos:
 - id_permiso
 - nombre
 --------------------------
-### Métodos: 
+Métodos: 
 editar_nombre()
 --------------------------
 
 Clase: Portafolio
 -----------------------
-### Atributos:
+Atributos:
 - id_portafolio
 - ganancia_total
 - saldo_cuenta
 - perdida_total
 -----------------------
-### Métodos: 
+Métodos: 
 Calcular_total_ invertido()
 Listar_cantidad_de_acciones _compradas()
 Calcular_ganancia()
@@ -122,7 +122,7 @@ Calcular_perdida()
 
 Clase: DetallePortafolio
 --------------------------
-### Atributos:
+Atributos:
 - id_detalle_portafolio
 - cantidad_acciones_compradas
 - precio_por_accion
@@ -132,7 +132,7 @@ Clase: DetallePortafolio
 - portafolio_id_portafolio
 - accion_id_accion
 --------------------------
-### Métodos: 
+Métodos: 
 calcular_ganancia()
 calcular_perdida()
 cargar_datos_de_accion()
@@ -142,7 +142,7 @@ cargar_datos_de_accion()
 
 Clase: Accion
 --------------------------
-### Atributos:
+Atributos:
 - id_accion
 - simbolo
 - nombre
@@ -155,7 +155,7 @@ Clase: Accion
 - ultimo_cierre
 - empresa_cuit
 --------------------------
-### Métodos: 
+Métodos: 
 Listar acciones()
 --------------------------
 
@@ -163,7 +163,7 @@ Listar acciones()
 
 Clase: Empresa
 --------------------------
-### Atributos:
+Atributos:
 - cuit
 - nombre
 - razon_social
