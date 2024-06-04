@@ -1,4 +1,4 @@
-# 😊 Bienvenidos a nuestro proyecto. 😊
+# Bienvenidos a nuestro proyecto. 
 
 ## Secciones:
 
