@@ -13,71 +13,71 @@ Transacciones - Corresponde a la operación de compra o venta del usuario
 Atributos de las entidades
 
 Inversor:
-A. tipo_de_documento
-B. numero_documento (PK)
-C. nombre
-D. apellido
-E. email
-F. contraseña
-G. saldo_inicial
-acciones:
-A. id_accion (PK)
-B. id_empresa (FK)
-C. nombre_empresa
-D. símbolo
-E. ultimo_Operando
-F. cantidad_Compra_diaria
-G. precio_Compra_actual
-H. precio_Venta_actual
-I. cantidad_Venta_diaria
-J. apertura
-K. mínimo_diario
-L. máximo_diario
-M. ultimo_Cierre
-Portafolios:
-A. id_Portafolio (PK)
-B. id_Inversor (FK)
-C. total_Invertido
-D. saldo_Cuenta
-E. ganancia_total
-F. perdida_total
-DetallePortafolio:
-A. id_Detalle_Portfolio (PK)
-B. id_Portafolio (FK)
-C. id_Acción (FK)
-D. cantidad_comprada
-E. monto_invertido
-F. ganancia_accion
-G. perdida_accion
-Transacciones:
-A. id_Transaccion (PK)
-B. id_Inversor (FK)
-C. id_Acción (FK)
-D. tipo transacción
-E. cantidad
-F. precio
-G. fecha_hora
-H. comisión
-empresas:
-A. cuit (PK)
-B. nombre
-B. pais
-B. ingresos_anuales
+* A. tipo_de_documento
+* B. numero_documento (PK)
+* C. nombre
+* D. apellido
+* E. email
+* F. contraseña
+* G. saldo_inicial
+* acciones:
+* A. id_accion (PK)
+* B. id_empresa (FK)
+* C. nombre_empresa
+* D. símbolo
+* E. ultimo_Operando
+* F. cantidad_Compra_diaria
+* G. precio_Compra_actual
+* H. precio_Venta_actual
+* I. cantidad_Venta_diaria
+* J. apertura
+* K. mínimo_diario
+* L. máximo_diario
+* M. ultimo_Cierre
+* Portafolios:
+* A. id_Portafolio (PK)
+* B. id_Inversor (FK)
+* C. total_Invertido
+* D. saldo_Cuenta
+* E. ganancia_total
+* F. perdida_total
+* DetallePortafolio:
+* A. id_Detalle_Portfolio (PK)
+* B. id_Portafolio (FK)
+* C. id_Acción (FK)
+* D. cantidad_comprada
+* E. monto_invertido
+* F. ganancia_accion
+* G. perdida_accion
+* Transacciones:
+* A. id_Transaccion (PK)
+* B. id_Inversor (FK)
+* C. id_Acción (FK)
+* D. tipo transacción
+* E. cantidad
+* F. precio
+* G. fecha_hora
+* H. comisión
+* empresas:
+* A. cuit (PK)
+* B. nombre
+* B. pais
+* B. ingresos_anuales
 
 ***
 
 # 3_ Establecer las relaciones entre las entidades identificadas
-La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
-La tabla Inversor tiene una relacion 1 a 1 con la tabla User
-la tabla User tiene una relacion 1 a 1 con la tabla Perfil
-La tabla Perfil tiene una relacion 1 a 1 con la tabla Permiso
-La tabla Inversor tiene una relacion 1 a 1 con la tabla Portafolio
-La tabla Portafolio tiene una relacion 1 a M con la tabla DetallePortafolio
-la tabla Inversor tiene una relacion 1 a 1 con la tabla Transaccion
-la tabla Transaccion tiene una relacion 1 a 1 con la tabla Accion
-La tabla TipoTransaccion tiene una relacion 1 a 1 con la tabla Transaccion
-La tabla Empresa tiene una relacion M a 1 con la tabla Acciones
-La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
+* La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
+* La tabla Inversor tiene una relacion 1 a 1 con la tabla User
+* la tabla User tiene una relacion 1 a 1 con la tabla Perfil
+* La tabla Perfil tiene una relacion 1 a 1 con la tabla Permiso
+* La tabla Inversor tiene una relacion 1 a 1 con la tabla Portafolio
+* La tabla Portafolio tiene una relacion 1 a M con la tabla DetallePortafolio
+* la tabla Inversor tiene una relacion 1 a 1 con la tabla Transaccion
+* la tabla Transaccion tiene una relacion 1 a 1 con la tabla Accion
+* La tabla TipoTransaccion tiene una relacion 1 a 1 con la tabla Transaccion
+* La tabla Empresa tiene una relacion M a 1 con la tabla Acciones
+* La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
 
 ***
 
