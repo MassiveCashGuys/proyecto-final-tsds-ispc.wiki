@@ -114,6 +114,7 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 * Empresa
 
 5_ Crear el modelo relacional resultante de la normalización
-`<a href="https://ibb.co/h8fJgBf"><img src="https://i.ibb.co/ZTmpfBm/336270259-598c5a40-b234-44d5-8632-f6dc282e7368.png" alt="336270259-598c5a40-b234-44d5-8632-f6dc282e7368" border="0"></a>`
+
+![BASE DE DATOS NORMALIZADA](https://ibb.co/h8fJgBf)
 
 6_ Documentar el diseño de la base de datos
