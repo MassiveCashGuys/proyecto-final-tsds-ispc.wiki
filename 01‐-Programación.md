@@ -342,7 +342,8 @@ Atributos:
 - cuit
 - nombre
 - razon_social
-- empresacol
-***
 
+***
+# 4_ Diagrama de Clase
+![Diagrama de Clases](https://i.postimg.cc/Jnv5TqrW/335044714-b026308e-e248-4801-9e1a-4782f54fc0ef.jpg)
 
