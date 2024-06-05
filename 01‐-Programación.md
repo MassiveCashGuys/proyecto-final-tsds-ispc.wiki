@@ -344,6 +344,6 @@ Atributos:
 - razon_social
 
 ***
-# 4_ Diagrama de Clase
+# 4- Diagrama de Clases:
 ![Diagrama de Clases](https://i.postimg.cc/Jnv5TqrW/335044714-b026308e-e248-4801-9e1a-4782f54fc0ef.jpg)
 
