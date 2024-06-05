@@ -180,14 +180,14 @@ Atributos:
 Descripción: Detalla las acciones dentro del portafolio del inversor.
 
 Atributos:
-• id_detalle_portafolio (PK): Clave primaria del detalle del portafolio.
-• cantidad_acciones_compradas: Cantidad de acciones compradas.
-• precio_por_accion: Precio de cada acción.
-• monto_invertido: Monto invertido en compra de acciones.
-• perdida: Perdida del capital por compra de las acciones.
-• ganancia: Ganancia por compra de las acciones.
-• Portafolio_id_portafolio (FK): Clave foranea al portafolio.
-• Accion_id_accion (FK): Clave foranea a la acción.
+* id_detalle_portafolio (PK): Clave primaria del detalle del portafolio.
+* cantidad_acciones_compradas: Cantidad de acciones compradas.
+* precio_por_accion: Precio de cada acción.
+* monto_invertido: Monto invertido en compra de acciones.
+* perdida: Perdida del capital por compra de las acciones.
+* ganancia: Ganancia por compra de las acciones.
+* Portafolio_id_portafolio (FK): Clave foranea al portafolio.
+* Accion_id_accion (FK): Clave foranea a la acción.
 
 ## Tabla: Permiso
 Descripción: Guarda los permisos que son asignados a los usuarios.
