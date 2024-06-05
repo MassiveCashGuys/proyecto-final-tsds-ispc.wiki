@@ -137,13 +137,14 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 Descripción: Detalla las acciones dentro del portafolio del inversor.
 Atributos:
 *  id_detalle_portafolio (PK): Clave primaria del detalle del portafolio.
+*  Portafolio_id_portafolio (FK): Clave foranea al portafolio.
+*  Accion_id_accion (FK): Clave foranea a la acción.
 *  cantidad_acciones_compradas: Cantidad de acciones compradas.
 *  precio_por_accion: Precio de cada acción.
 *  monto_invertido: Monto invertido en compra de acciones.
 *  perdida: Perdida del capital por compra de las acciones.
 *  ganancia: Ganancia por compra de las acciones.
-*  Portafolio_id_portafolio (FK): Clave foranea al portafolio.
-*  Accion_id_accion (FK): Clave foranea a la acción.
+
 
 ## Tabla: Permiso
 Descripción: Guarda los permisos que son asignados a los usuarios.
@@ -161,18 +162,19 @@ Atributos:
 Descripción: Registra las transacciones realizadas por los inversores.
 Atributos:
 *  id_transaccion (PK): Clave primaria de la transacción.
+*  Inversor_cuit (FK): Clave foránea del inversor.
+*  Accion_id_accion (FK): Clave foránea de la accion.
+*  id_Tipo_Transaccion (FK): Clave foránea de la transacción.
 *  fecha_hora: Fecha y hora de la transacción.
 *  cantidad_acciones: Cantidad de acciones compradas o vendidas en la transacción.
 *  precio: Precio total de las acciones compradas o vendidas.
 *  comision_broker: Comisión del broker.
-*  Inversor_cuit (FK): Clave foránea del inversor.
-*  Accion_id_accion (FK): Clave foránea de la accion.
-*  id_Tipo_Transaccion (FK): Clave foránea de la transacción.
 
 ## Tabla: Accion
 Descripción: Almacena información sobre las acciones disponibles.
 Atributos:
 *  id_accion (PK): Clave primaria de la acción.
+*  Cuit_Empresa (FK): Clave foranea a la empresa de la acción.
 *  simbolo: Símbolo de la empresa de la acción.
 *  nombre: Nombre de la empresa de la acción.
 *  cantidad_compra_diaria: Cantidad de acciones compradas por día.
@@ -182,7 +184,6 @@ Atributos:
 *  minimo_diario: Precio mínimo diario de la acción.
 *  maximo_diario: Precio máximo diario de la acción.
 *  ultimo_cierre: Precio de cierre de la acción al final del día.
-*  Cuit_Empresa (FK): Clave foranea a la empresa de la acción.
 
 ## Tabla: TipoTransaccion
 Descripción: Contiene los diferentes tipos de transacciones posibles.
