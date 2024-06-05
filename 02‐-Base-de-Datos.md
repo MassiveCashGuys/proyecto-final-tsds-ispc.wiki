@@ -205,6 +205,7 @@ Atributos:
 
 ## Tabla: Transaccion
 Descripción: Registra las transacciones realizadas por los inversores.
+
 Atributos:
 *  id_transaccion (PK): Clave primaria de la transacción.
 *  Inversor_cuit (FK): Clave foránea del inversor.
@@ -217,6 +218,7 @@ Atributos:
 
 ## Tabla: Accion
 Descripción: Almacena información sobre las acciones disponibles.
+
 Atributos:
 *  id_accion (PK): Clave primaria de la acción.
 *  Cuit_Empresa (FK): Clave foranea a la empresa de la acción.
@@ -232,12 +234,14 @@ Atributos:
 
 ## Tabla: TipoTransaccion
 Descripción: Contiene los diferentes tipos de transacciones posibles.
+
 Atributos:
 *  id_Tipo_Transaccion (PK): Identificador único del tipo de transacción.
 *  nombre: Nombre descriptivo del tipo de transacción.
 
 ## Tabla: Empresa
 Descripción: Guarda los datos de las empresas que emiten las acciones.
+
 Atributos:
 *  cuit (PK): Clave primaria de la empresa.
 *  nombre: Nombre de la empresa.
@@ -246,6 +250,7 @@ Atributos:
 ### ACLARACIONES 
 **Relación Uno a Muchos (1:N):**
 Entre TipoInversor e Inversor asumimos una relación 1 a Muchos ya que un tipo de inversor puede aplicarse a muchos inversores, pero cada inversor solo puede tener ser un tipo de inversor.
+
 También aplicamos esta lógica a las siguientes relaciones:
 
 *  TipoDocumento e Inversor.
