@@ -73,7 +73,7 @@ Atributos de las entidades
 
 # 3_ Establecer las relaciones entre las entidades identificadas
 * La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
-* La tabla Inversor tiene una relacion 1 a 1 con la tabla User
+* La tabla Perfil tiene una relacion 1 a 1 con la tabla User
 * la tabla User tiene una relacion 1 a 1 con la tabla Perfil
 * La tabla Perfil tiene una relacion 1 a 1 con la tabla Permiso
 * La tabla Inversor tiene una relacion 1 a 1 con la tabla Portafolio
@@ -248,22 +248,8 @@ Atributos:
 
 ### ACLARACIONES 
 **Relación Uno a Muchos (1:N):**
-Entre TipoInversor e Inversor asumimos una relación 1 a Muchos ya que un tipo de inversor puede aplicarse a muchos inversores, pero cada inversor solo puede tener ser un tipo de inversor.
-
-También aplicamos esta lógica a las siguientes relaciones:
-
-*  TipoDocumento e Inversor.
-*  Inversor y Transacción
-*  Acción y Transacción
-*  TipoTransaccion y Transacción
-*  Empresa y Acción
-*  Portafolio y DetallePortafolio.
-*  Acción y DetallePortafolio
-*  Perfil y User
-*  Permiso y Perfil
 
 **Relación Uno a Uno (1:1):**
-*  Entre Inversor y Portafolio se asumió una relación 1:1 ya que cada inversor tiene un único portafolio y viceversa. Esta relación se podría haber interpretado como uno a muchos (1:N) si se permitiera a un inversor tener múltiples portafolios, pero para mantener la simplicidad el equipo optó por 1:1.
 
 **Relación Mucho a Mucho (N:N):**
-*  DetallePortafolio: Se creó esta tabla para poder manejar la relación entre Portafolio y Acción, ya que un portafolio puede contener múltiples acciones y una acción puede estar en múltiples portafolios relación (N:N).
+
