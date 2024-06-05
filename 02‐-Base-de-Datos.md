@@ -127,7 +127,7 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 
 # 5_ Crear el modelo relacional resultante de la normalización
 
-![BASE DE DATOS NORMALIZADA](https://i.postimg.cc/L5VX7QHY/336270259-598c5a40-b234-44d5-8632-f6dc282e7368.png)
+![BASE DE DATOS NORMALIZADA](https://i.postimg.cc/Nf2KxDX4/145888.jpg)
 
 ***
 
