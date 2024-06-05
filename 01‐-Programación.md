@@ -13,7 +13,7 @@ Atributos:
 - Tipo de documento, id de tipo de documento
 - Portfolio, id portafolio
 - User, user
-- Tipoinversor, id tipo inversor
+- Tipo de inversor, id de tipo de inversor
 
 Métodos:
 * crear inversor
@@ -166,7 +166,6 @@ Atributos:
 - cuit
 - nombre
 - razon social
-- empresa col
 ***
 
 # 2- Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el equipo.
