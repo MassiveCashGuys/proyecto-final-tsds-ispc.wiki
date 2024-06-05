@@ -137,44 +137,43 @@ Tercera forma normal (3FN): En el ultimo proceso de normalización de la base de
 Descripción: Representa a los usuarios que utilizan la aplicación ARGBroker Demo para realizar transacciones en la Bolsa de Valores.
 
 Atributos:
-* id_tipo_documento (INT): Identificador del tipo de documento del inversor.
-* cuit (INT): Clave Única de Identificación Tributaria del inversor.
-* numero_documento (INT): Número de documento único del inversor. Puede ser DNI, Pasaporte, etc.
-* nombre (VARCHAR(45)): Nombre del inversor.
-* apellido (VARCHAR(45)): Apellido del inversor.
-* tipoDocumento_id_ (INT): Clave foránea que referencia al tipo de documento del inversor.
+* id_tipo_documento: Identificador del tipo de documento del inversor.
+* cuit: Clave Única de Identificación Tributaria del inversor.
+* numero_documento: Número de documento único del inversor. Puede ser DNI, Pasaporte, etc.
+* nombre: Nombre del inversor.
+* apellido: Apellido del inversor.
 
 ## Tabla: Tipo de Inversor
 Descripción: Define los diferentes tipos de inversores que pueden existir en el sistema.
 
 Atributos:
-* id_tipo_inversor (INT): Identificador único del tipo de inversor. Actúa como clave primaria.
-* nombre (VARCHAR(45)): Nombre descriptivo del tipo de inversor.
+* id_tipo_inversor: Identificador único del tipo de inversor. Actúa como clave primaria.
+* nombre: Nombre descriptivo del tipo de inversor.
 
 ## Tabla: User
 Descripción: Contiene la información de autenticación de los usuarios que utilizan la aplicación.
 
 Atributos:
-* user (VARCHAR(45)): Nombre de usuario único.
-* contraseña (VARCHAR(45)): Contraseña para el acceso seguro al sistema.
-* id_perfil (INT): Clave foránea que referencia al perfil asociado al usuario.
+* user: Nombre de usuario único.
+* contraseña: Contraseña para el acceso seguro al sistema.
+* id_perfil: Clave foránea que referencia al perfil asociado al usuario.
 
 ## Tabla: Perfil
 Descripción: Define los perfiles de los usuarios y sus permisos dentro de la aplicación.
 
 Atributos:
-* id_perfil (INT): Identificador único del perfil. Actúa como clave primaria.
-* nombre (VARCHAR(45)): Nombre descriptivo del perfil.
-* id_permiso (INT): Clave foránea que referencia a los permisos asignados al perfil.
+* id_perfil: Identificador único del perfil. Actúa como clave primaria.
+* nombre: Nombre descriptivo del perfil.
+* id_permiso: Clave foránea que referencia a los permisos asignados al perfil.
 
 ## Tabla: Portafolio
 Descripción: Representa el portafolio de inversiones del inversor, mostrando el estado de sus inversiones.
 
 Atributos:
-* id_portafolio (INT): Identificador único del portafolio. Actúa como clave primaria.
-* ganancia_total (DECIMAL): Ganancia total obtenida por el portafolio hasta la fecha.
-* saldo_cuenta (DECIMAL): Saldo actual disponible en la cuenta del portafolio.
-* perdida_total (DECIMAL): Pérdida total sufrida por el portafolio hasta la fecha.
+* id_portafolio: Identificador único del portafolio. Actúa como clave primaria.
+* ganancia_total: Ganancia total obtenida por el portafolio hasta la fecha.
+* saldo_cuenta: Saldo actual disponible en la cuenta del portafolio.
+* perdida_total: Pérdida total sufrida por el portafolio hasta la fecha.
 
 ## Tabla: DetallePortafolio
 Descripción: Detalla las acciones dentro del portafolio del inversor.
