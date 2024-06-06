@@ -456,19 +456,67 @@ Métodos:
 * MostrarEmpresa()
 ***
 # 3- Identificar las relaciones entre clases.
-La clase **TipoDocumento** tiene una relación de asociación 1 a 1 con la clase **Inversor**
-La clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **User**
-la clase **User** tiene una relación de asociación 1 a 1 con la clase **Perfil**
-La clase **Perfil** tiene una relación de asociación 1 a 1 con la clase **Permiso**
-La clase **Inverso**r tiene una relación de asociación 1 a 1 con la clase **Portafolio**
-La clase **Portafolio** tiene una relación de agregación 0 a M con la clase **DetallePortafolio**
-la clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **Transaccion**
-la clase **Transaccion** tiene una relación de asociación 1 a 1 con la clase **Accion** 
-La clase **TipoTransaccion** tiene una relación de asociación 1 a 1 con la clase **Transacción**
-La clase **Empresa** tiene una relación de asociación 1 a 1 con la clase **Accion**
-La clase **TipoInversor** tiene una relación de asociación 1 a 1 con la clase **Inversor**
+Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se solicita:
+Identificar las relaciones entre clases.
+
+* La clase **TipoDocumento** tiene una relación de asociación 1 a 1 con la clase **Inversor**
+* La clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **User**
+* la clase **User** tiene una relación de asociación 1 a 1 con la clase **Perfil**
+* La clase **Perfil** tiene una relación de asociación 1 a 1 con la clase **Permiso**
+* La clase **Inverso**r tiene una relación de asociación 1 a 1 con la clase **Portafolio**
+* La clase **Portafolio** tiene una relación de agregación 0 a M con la clase **DetallePortafolio**
+* la clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **Transaccion**
+* la clase **Transaccion** tiene una relación de asociación 1 a 1 con la clase **Accion** 
+* La clase **TipoTransaccion** tiene una relación de asociación 1 a 1 con la clase **Transacción**
+* La clase **Empresa** tiene una relación de asociación 1 a 1 con la clase **Accion**
+* La clase **TipoInversor** tiene una relación de asociación 1 a 1 con la clase **Inversor**
 ***
 # 4- Realizar el diagrama de Clases:
 ![Image](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/95646667/ea58a82f-3b1b-4743-9d23-f609e074924c)
 ***
+# 5- Documentar Titulo, Descripción, nomenclatura y comentarios 
+Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se solicita:
+
+**Documentar el diseño especificando:**
+a. Un título significativo. Debe reflejar el propósito del sistema.
+b. Una breve descripción que explique el contexto, objetivo y alcance del
+diagrama.
+c. Nomenclatura elegida para nombres de clases, atributos y métodos.
+d. Comentarios y/o notas que se considere necesario para proporcionar
+información adicional o explicar decisiones de diseño.
+
+a. Un título significativo. Debe reflejar el propósito del sistema.
+ARGBroker que representa un sistema de inversión de nacionalidad Argentina.
+
+b. Una breve descripción que explique el contexto, objetivo y alcance del
+diagrama.
+
+**Contexto**
+En el ámbito de las inversiones y el comercio de acciones, **ARGBroker** es un intermediario financiero que facilita la compra y venta de acciones, entre inversores y el mercado.  **ARGBroker** puede ofrecer un servicio de ejecución de órdenes de compra y venta y la gestión del portafolio del inversores. 
+
+**Objetivo**
+El objetivo principal de **ARGBroker** es facilitar la compra y venta de acciones en el mercado y gestionar los portafolios de los inversores. 
+
+**Alcance**
+El diagrama abarcará los siguientes elementos y flujos:
+Inversores: Personas o entidades que desean comprar o vender acciones.
+Transacciones:Las solicitudes que los inversores envían para realizar ordenes de ventas de acciones.
+Empresas:Las cuales ponen a disposición sus acciones para las transacciones pertinentes de las mismas con información detallada de los datos de las acciones (precio, cantidades, límite de compra ,etc).
+
+El diagrama detallará el flujo de información desde que un inversor coloca una orden, cómo el broker procesa esta orden, la interacción con el mercado de valores, y cómo se confirma la transacción al inversor. Además, puede incluir aspectos adicionales como las comisiones y tarifas que cobra el broker, y la gestión de riesgos y cumplimiento normativo.
+
+Esta representación será útil tanto para nuevos inversores que buscan entender cómo funcionan sus transacciones, como para profesionales del sector que deseen optimizar y evaluar sus procesos operativos.
+
+c. Nomenclatura elegida para nombres de clases, atributos y métodos.
+La nomenclatura utilizada:
+Para el desarrollo del diagrama de clases utilizaremos la nomenclatura camelCase ya sea para los atributos, métodos y nombre de las clases.
+Para el desarrollo del diagrama de la base de dato utilizaremos la nomenclatura snakeCase ya sea para el nombre de las tablas como para el nombre de los atributos de la tabla.
+
+d. Comentarios y/o notas que se considere necesario para proporcionar
+información adicional o explicar decisiones de diseño.
+
+El diseño planteado para la base de dato fue consensuado entre los integrantes de la empresa, verificando cada uno de los atributos como también el nombre de las tablas, las cuales sean representativas cuando uno observa el diagrama de la base de datos en su totalidad y facilite una rápida comprensión de los datos que se almacenan en la base de datos y como se relacionan las tablas entre sí.
+
+Realizamos un trabajo del diseño del diagrama de clases teniendo en cuenta el diagrama de la base de datos, teniendo en cuenta los criterios del nombre de los atributos y de las tablas confeccionamos el diagrama de clases, con un trabajo en conjunto de los integrantes.
+
 
