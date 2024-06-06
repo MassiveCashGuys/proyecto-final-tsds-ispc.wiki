@@ -478,13 +478,7 @@ Identificar las relaciones entre clases.
 Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se solicita:
 
 **Documentar el diseño especificando:**
-* Un título significativo. Debe reflejar el propósito del sistema.
-* Una breve descripción que explique el contexto, objetivo y alcance del diagrama.
-* Nomenclatura elegida para nombres de clases, atributos y métodos.
-* Comentarios y/o notas que se considere necesario para proporcionar información adicional o explicar decisiones de diseño.
-
-* **Un título significativo. **
-Debe reflejar el propósito del sistema.
+* **Un título significativo, debe reflejar el propósito del sistema.**
 ARGBroker que representa un sistema de inversión de nacionalidad Argentina.
 
 * **Una breve descripción que explique el contexto, objetivo y alcance del diagrama.**
