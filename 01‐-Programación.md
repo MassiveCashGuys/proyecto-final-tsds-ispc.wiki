@@ -176,121 +176,196 @@ Nuestro equipo definió utilizar las siguientes nomenclaturas:
 
 * Metodos -> Lower Camel Case. 
 
-* Atributos -> minúscula y en caso de espacios en ER usar _ .
+* Atributos -> Lower Camel Case.
 
 **Clase: Inversor**
 
 Atributos:
-- id_tipo_documento
-- cuit
-- nro_documento
-- nombre
-- apellido
-- Tipodocumento_id_tipo_documento
-- Portfolio_id_portafolio
-- User_user
-- Tipoinversor_id_tipo_inversor
+* cuit : int
+* numeroDocumento : int
+* nombre :String
+* apellido :String
+* tipoDocumento:TipoDocimento
+* portafolio :PortaFolio
+* user : User
+* tipoInversor : TipoInversor
+
 
 Métodos:
-* crear_inversor()
-* modificar_inversor()
+* conoceTipoDocumento()
+* conocePortafolio()
+* conoceUser()
+* conoceTipoInversor()
+* obtenerCuit()
+* modificarCuit()
+* obtenerNumeroDocumento()
+* modificarNumeroDocumento()
+* obtenerNombre()
+* modificarNombre()
+* modificarApellido()
+* crearInversor()
+* modificarInversor()
+* mostrarInversor()
 ***
 
 **Clase: TipoInversor**
 
 Atributos:
-- id_tipo_inversor
-- nombre
+* idTipoInversor: int
+* nombre :String
 
 Métodos:
-* editar_nombre()
+obtenerTipoInversor()
+modificarTipoInversor()
+obtenerNombre()
+modificarNombre()
+mostarTipoInversor()
+crearTipoInversor()
 ***
 
 Clase: TipoDocumento
 
 Atributos:
-- id_tipo_documento
-- nombre
+* idTipoDocumento : int
+* nombre :String
 
 Métodos: 
-* editar_nombre()
+* obtenerTipoDocumento()
+* modificarTipoDocumento()
+* obtenerNombre()
+* modificarNombre()
+* crearTipoDocumento()
+* mostrarTipoDocumento()
 ***
 
 Clase: Transaccion
 
 Atributos:
-- id_transaccion
-- fecha_hora
-- cantidad_acciones
-- precio
-- comision_broker
-- transaccioncol
-- Accion_id_accion
-- Inversor_cuit
-- Tipotransaccion_id_Tipo_transaccion 
+* idTransaccion: int
+* fechaHora : date
+* cantidadAcciones: int
+* precio : float
+* comisionBroker: float
+* transaccion : Transaccion
+* accion: Accion
+* inversor: Inversor
+* tipoTransaccion: TipoTransaccion
 
 Métodos: 
-* crear_transaccion()
+* conoceAccion()
+* conoceInversor()
+* conoceTipoTransaccion()
+* obtenerIdTransaccion()
+* obtenerFechaHora()
+* obtenerCantidadAcciones()
+* obtenerPrecio()
+* obtenerComisionBroker()
+* conoceTransaccion()
+* conoceAccion()
+* conoceInversor()
+* conoceTipoTransaccion()
+* modificarIdTransaccion()
+* modificarFechaHora()
+* modificarCantidadAcciones()
+* modificarPrecio()
+* modificarComisionBroker()
+* crearTransaccion()
+* modificarTransaccion()
+* mostrarTransaccion()
 ***
 
 
 Clase: TipoTransaccion
 
 Atributos:
-- id_tipo_transaccion
-- nombre
+* idTipoTransaccion: int
+* nombre :String
 
 Métodos: 
-* editar_nombre()
+* obtenerTipoTransaccion()
+* modificarTipoTransaccion()
+* obtenerNombre()
+* modificarNombre()
+* mostarTipoTransaccion()
+* crearTipoTransaccion()
 ***
 
 Clase: User
 
 Atributos:
-- user
-- contrasena
-- perfil_id_perfil
+* usuario:String
+* contraseña:String
+* perfil : Perfil
 
 Métodos: 
-* crear_usuario()
+* conocePerfil()
+* obtenerUsuario()
+* modificarUsuario()
+* modificarContraseña()
+* modificarUser()
+* crearUser()
+* mostrarContraseña()
 * login()
 * logout()
-* recuperar_contrasena()
+* recuperarContraseña()
 ***
 
 Clase: Perfil
 
 Atributos:
-- id_perfil
-- nombre
-- permiso_id_permiso
+* idPerfil: int
+* nombre :String
+* permiso:Permiso
 
 Métodos: 
-* editar_nombre()
+* obtenerIdPerfil()
+* modificarIdPerfil()
+* obtenerNombre()
+* modificarNombre()
+* mostrarPerfil()
+* conocePermiso()
+* crearPerfil()
 ***
 
 Clase: Permiso
 
 Atributos:
-- id_permiso
-- nombre
+* idPermiso: int
+* nombre :String
 
 Métodos: 
-* editar_nombre()
+* mostarIdPermiso()
+* mostarNombre()
+* modificarIdPermiso()
+* modificarNombre()
+* modificarPermiso()
+* mostarPermiso()
+* crearPermiso()
 ***
 
 Clase: Portafolio
 
 Atributos:
-- id_portafolio
-- ganancia_total
-- saldo_cuenta
-- perdida_total
+* idPortafolio : int
+* gananciaTotal : float
+* saldoCuenta : float
+* perdidaTotal : float
 
 Métodos: 
-* Calcular_total_ invertido()
-* Listar_cantidad_de_acciones _compradas()
-* Calcular_ganancia()
+* modificarIdPortafolio()
+* modificarGananciaTotal()
+* modificarSaldoCuenta()
+* modificarPerdidaTotal()
+* obtenerIdPortafolio()
+* obtenerGananciaTotal()
+* obtenerSaldoCuenta()
+* obtenerPerdidaTotal()
+* modificarPortafolio()
+* crearPortafolio()
+* mostrarPortafolio()
+* CalcularTotalInvertido()
+* ListarCantidadAccionesCompradas()
+* CalcularGanancia()
 * Calcular_perdida()
 ***
 
@@ -298,19 +373,36 @@ Métodos:
 Clase: DetallePortafolio
 
 Atributos:
-- id_detalle_portafolio
-- cantidad_acciones_compradas
-- precio_por_accion
-- monto_invertido
-- perdida
-- ganancia
-- portafolio_id_portafolio
-- accion_id_accion
+* idDetallePortafolio : int
+* cantidadAccionesCompradas : int
+* precioPorAccion : float
+* montoInvertido: float
+* perdida : float
+* ganancia : float
+* portafolio : PortaFolio
+* accion : Accion
 
 Métodos: 
-* calcular_ganancia()
-* calcular_perdida()
-* cargar_datos_de_accion()
+* conoceAccion()
+* conocePortafolio()
+* tomarIdDetallaPortafolio()
+* modificarIdDetallePortafolio()
+* tomarCantidadAccionesCompradas()
+* modificarCantidadAccionesCompradas()
+* tomarPrecioPorAccion()
+* modificarPrecioPorAccion()
+* tomarMontoInvertido()
+* modificarMontoInvertido()
+* tomarPerdida()
+* modificarPerdida()
+* tomarGanancia()
+* modificarGanancia()
+* crarDetallePortafolio()
+* modificarDetallePortafolio()
+* mostrarDetallePortafolio()
+* calcularGanancia()
+* calcularPerdida()
+* cargarDatosAccion()
 ***
 
 
@@ -318,31 +410,55 @@ Métodos:
 Clase: Accion
 
 Atributos:
-- id_accion
-- simbolo
-- nombre
-- cantidad_compra_diaria
-- precio_venta_actual
-- cantidad_venta_diaria
-- apertura
-- minimo_diario
-- maximo_diario
-- ultimo_cierre
-- empresa_cuit
+* idAccion : int
+* simbolo : String
+* nombre : String
+* cantidadCompraDiaria : int
+* precioVentaActual : float
+* cantidadVentaDiaria : float
+* apertura : date
+* minimoDiario: int
+* maximoDiario : int
+* ultimoCierre : float
+* empresa: Empresa
 
 Métodos: 
-* Listar acciones()
+* modificarIdAccion()
+* modificarSimbolo()
+* modificarNombre()
+* modificarCantidadCompraDiaria()
+* modificarPrecioVentaActual()
+* modificarCantidadVentaDiaria()
+* modificarApertura()
+* modificarMinimoDiario()
+* modificarMaximoDiario()
+* modificarUltimoCierre()
+* obtenerIdAccion()
+* obtenerSimbolo()
+* obtenerNombre()
+* obtenerCantidadCompraDiaria()
+* obtenerPrecioVentaActual()
+* obtenerCantidadVentaDiaria()
+* obtenerApertura()
+* obtenerMinimoDiario()
+* obtenerMaximoDiario()
+* obtenerUltimoCierre()
+* conoceEmpresa()
+* mostarEmpresa()
+* modificarEmpresa()
+* crearEmpresa()
 ***
 
-
-
 Clase: Empresa
-
-Atributos:
-- cuit
-- nombre
-- razon_social
-
+* obtenerCuit()
+* modificarCuit()
+* obtenerRazonSocial()
+* modificarRazonSocial()
+* obtenerNombre()
+* modificarNombre()
+* modificarEmpresa()
+* crearEmpresa()
+* MostrarEmpresa()
 ***
 # 4- Realizar el diagrama de Clases:
 ![diagrama_de_clases](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/1327770/3da35edc-51bd-4518-86fe-ab97850a7ba9)
