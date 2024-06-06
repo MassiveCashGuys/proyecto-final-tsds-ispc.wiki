@@ -455,6 +455,20 @@ Métodos:
 * crearEmpresa()
 * MostrarEmpresa()
 ***
+# 3- Identificar las relaciones entre clases.
+La clase **TipoDocumento** tiene una relación de asociación 1 a 1 con la clase **Inversor**
+La clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **User**
+la clase **User** tiene una relación de asociación 1 a 1 con la clase **Perfil**
+La clase **Perfil** tiene una relación de asociación 1 a 1 con la clase **Permiso**
+La clase **Inverso**r tiene una relación de asociación 1 a 1 con la clase **Portafolio**
+La clase **Portafolio** tiene una relación de agregación 0 a M con la clase **DetallePortafolio**
+la clase **Inversor** tiene una relación de asociación 1 a 1 con la clase **Transaccion**
+la clase **Transaccion** tiene una relación de asociación 1 a 1 con la clase **Accion** 
+La clase **TipoTransaccion** tiene una relación de asociación 1 a 1 con la clase **Transacción**
+La clase **Empresa** tiene una relación de asociación 1 a 1 con la clase **Accion**
+La clase **TipoInversor** tiene una relación de asociación 1 a 1 con la clase **Inversor**
+***
 # 4- Realizar el diagrama de Clases:
 ![Image](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/95646667/ea58a82f-3b1b-4743-9d23-f609e074924c)
+***
 
