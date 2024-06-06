@@ -72,17 +72,17 @@ Atributos de las entidades
 ***
 
 # 3_ Establecer las relaciones entre las entidades identificadas
-* La tabla TipoDocumento tiene una relacion 1 a 1 con la tabla Inversor
-* La tabla Perfil tiene una relacion 1 a 1 con la tabla User
-* la tabla User tiene una relacion 1 a 1 con la tabla Perfil
-* La tabla Perfil tiene una relacion 1 a 1 con la tabla Permiso
-* La tabla Inversor tiene una relacion 1 a 1 con la tabla Portafolio
-* La tabla Portafolio tiene una relacion 1 a M con la tabla DetallePortafolio
-* la tabla Inversor tiene una relacion 1 a 1 con la tabla Transaccion
-* la tabla Transaccion tiene una relacion 1 a 1 con la tabla Accion
-* La tabla TipoTransaccion tiene una relacion 1 a 1 con la tabla Transaccion
-* La tabla Empresa tiene una relacion M a 1 con la tabla Acciones
-* La tabla TipoInversor tiene una relacion 1 a 1 con la tabla Inversor
+* La tabla **TipoDocumento** tiene una relacion 1 a 1 con la tabla **Inversor**: Se asumió una relación 1:1 ya que cada inversor debe tener un único tipo de documento.
+* La tabla **Perfil** tiene una relacion 1 a 1 con la tabla **User**: Se asumió una relación 1:1 ya que cada inversor debe estar asociado a un único usuario y cada usuario a un único inversor.
+* la tabla **User** tiene una relación 1 a 1 con la tabla **Perfil**: Se asumió una relación 1:1 ya que cada usuario debe tener un único perfil.
+* La tabla **Perfil** tiene una relación 1 a 1 con la tabla **Permiso**: Se asumió una relación 1:1 ya que cada perfil debe tener un único permiso.
+* La tabla **Inversor** tiene una relación 1 a 1 con la tabla **Portafolio**: Se asumió una relación 1:1 ya que cada inversor debe tener un único portafolio.
+* La tabla **Portafolio** tiene una relación 0 a * con la tabla **DetallePortafolio**: Cada Portafolio puede tener múltiples DetallePortafolio (o ninguno), pero cada DetallePortafolio está asociado a un único Portafolio.
+* la tabla **Inversor ** tiene una relación 1 a * con la tabla **Transacción**: Cada Inversor puede tener múltiples Transacción, pero cada Transacción está asociada a un único Inversor.
+* la tabla **Transacción ** tiene una relación 1 a 1 con la tabla **Acción**: Se asumió una relación 1:1 ya que cada transacción debe estar asociada a una única acción.
+* La tabla **Transacción** tiene una relación 1 a 1 con la tabla **TipoTransaccion**: Se asumió una relación 1:1 ya que cada transacción debe tener un único tipo de transacción.
+* La tabla **Empresa** tiene una relación 1 a 1 con la tabla **Acciones**: Se asumió una relación 1:1 ya que cada acción está asociada a una única empresa.
+* La tabla **TipoInversor** tiene una relación 1 a 1 con la tabla **Inversor**: Cada Inversor está asociado a un único TipoInversor y cada TipoInversor está asociado a un único Inversor.
 
 ***
 
@@ -247,9 +247,20 @@ Atributos:
 *  razon_social: Razón social de la empresa.
 
 ### ACLARACIONES 
-**Relación Uno a Muchos (1:N):**
-
 **Relación Uno a Uno (1:1):**
+Entre Inversor y Portafolio se asumió una relación 1:1 ya que cada inversor tiene un único portafolio y viceversa. Esta relación se podría haber interpretado como uno a muchos (1:N) si se permitiera a un inversor tener múltiples portafolios, pero para mantener la simplicidad el equipo optó por 1:1. Utilizando esta misma lógica asumimos las siguientes relaciones.
 
-**Relación Mucho a Mucho (N:N):**
+*  Inversor - User
+*  Inversor - Tipo Documento
+*  Transacción - Tipo Transacción
+*  Transacción - Acción
+*  Acción - Empresa
+*  User - Perfil
+*  Perfil - Permiso
+*  TipoInversor - Inversor
 
+**Relación Uno a Mucho (1:*):**
+Entre Inversor y Transacción se asumió una relación 1:* ya que cada Inversor puede tener múltiples Transacción, pero cada Transacción está asociada a un único Inversor.
+
+**Relación Cero a Mucho (0:*):**
+Entre Portafolio y DetallePortafolio se asume una relación cero a muchos ya que cada Portafolio puede tener múltiples DetallePortafolio (o ninguno), pero cada DetallePortafolio está asociado a un único Portafolio. Esto se asume porque un portafolio puede contener varias inversiones detalladas o puede estar vacío si aún no se han realizado inversiones.
