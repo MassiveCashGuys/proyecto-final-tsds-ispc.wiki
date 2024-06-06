@@ -345,5 +345,6 @@ Atributos:
 
 ***
 # 4- Realizar el diagrama de Clases:
-![Diagrama de clases](https://drive.google.com/file/d/14lTnxJkS-qwkcrwq8WiLoyZLCVjbZDqh/view)
+![diagrama_de_clases](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/1327770/3da35edc-51bd-4518-86fe-ab97850a7ba9)
+
 
