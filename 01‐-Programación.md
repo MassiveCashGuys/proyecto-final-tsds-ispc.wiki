@@ -215,12 +215,12 @@ Atributos:
 * nombre :String
 
 Métodos:
-obtenerTipoInversor()
-modificarTipoInversor()
-obtenerNombre()
-modificarNombre()
-mostarTipoInversor()
-crearTipoInversor()
+* obtenerTipoInversor()
+* modificarTipoInversor()
+* obtenerNombre()
+* modificarNombre()
+* mostarTipoInversor()
+* crearTipoInversor()
 ***
 
 Clase: TipoDocumento
