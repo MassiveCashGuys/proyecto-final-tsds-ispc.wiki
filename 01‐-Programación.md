@@ -479,6 +479,7 @@ Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se sol
 
 **Documentar el diseño especificando:**
 * **Un título significativo, debe reflejar el propósito del sistema.**
+
 ARGBroker que representa un sistema de inversión de nacionalidad Argentina.
 
 * **Una breve descripción que explique el contexto, objetivo y alcance del diagrama.**
