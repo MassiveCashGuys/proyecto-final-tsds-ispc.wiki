@@ -472,7 +472,7 @@ Identificar las relaciones entre clases.
 * La clase **TipoInversor** tiene una relación de asociación 1 a 1 con la clase **Inversor**
 ***
 # 4- Realizar el diagrama de Clases:
-![Image](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/95646667/ea58a82f-3b1b-4743-9d23-f609e074924c)
+![Image](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/95646667/ad3bcd64-9e4c-4ad7-a7b5-5d71f6f44af3)
 ***
 # 5- Documentar Titulo, Descripción, nomenclatura y comentarios 
 Basándose en los requerimientos funcionales del proyecto ARGBroker Demo, se solicita:
