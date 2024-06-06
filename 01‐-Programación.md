@@ -345,5 +345,5 @@ Atributos:
 
 ***
 # 4- Realizar el diagrama de Clases:
-![Diagrama de Clases](https://i.postimg.cc/Jnv5TqrW/335044714-b026308e-e248-4801-9e1a-4782f54fc0ef.jpg)
+![Diagrama de Clases](https://drive.google.com/file/d/14lTnxJkS-qwkcrwq8WiLoyZLCVjbZDqh/view?usp=sharing)
 
