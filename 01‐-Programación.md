@@ -30,7 +30,7 @@ Métodos:
 * editar nombre
 ***
 
-Clase: Tipo de Documento
+**Clase: Tipo de Documento**
 
 Atributos:
 - id de tipo documento
@@ -40,7 +40,7 @@ Métodos:
 * editar nombre
 ***
 
-Clase: Transaccion
+**Clase: Transaccion**
 
 Atributos:
 - id de transaccion
@@ -58,7 +58,7 @@ Métodos:
 ***
 
 
-Clase: Tipo de Transaccion
+**Clase: Tipo de Transaccion**
 
 Atributos:
 - id de tipo de transaccion
@@ -68,7 +68,7 @@ Métodos:
 * editar nombre
 ***
 
-Clase: User
+**Clase: User**
 
 Atributos:
 - user
@@ -82,7 +82,7 @@ Métodos:
 * recuperar contrasena
 ***
 
-Clase: Perfil
+**Clase: Perfil**
 
 Atributos:
 - id de perfil
@@ -93,7 +93,7 @@ Métodos:
 * editar nombre
 ***
 
-Clase: Permiso
+**Clase: Permiso**
 
 Atributos:
 - id de permiso
@@ -103,7 +103,7 @@ Métodos:
 * editar nombre
 ***
 
-Clase: Portafolio
+**Clase: Portafolio**
 
 Atributos:
 - id de portafolio
@@ -119,7 +119,7 @@ Métodos:
 ***
 
 
-Clase: Detalle de Portafolio
+**Clase: Detalle de Portafolio**
 
 Atributos:
 - id de detalle portafolio
@@ -136,10 +136,7 @@ Métodos:
 * calcular perdida
 * cargar datos de accion
 ***
-
-
-
-Clase: Accion
+**Clase: Accion**
 
 Atributos:
 - id de accion
@@ -158,9 +155,7 @@ Métodos:
 * Listar acciones
 ***
 
-
-
-Clase: Empresa
+* Clase: Empresa
 
 Atributos:
 - cuit
@@ -310,7 +305,7 @@ Métodos:
 * recuperarContraseña()
 ***
 
-<<
+* Clase: Perfil
 
 Atributos:
 * idPerfil: int
