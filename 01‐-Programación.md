@@ -155,7 +155,7 @@ Métodos:
 * Listar acciones
 ***
 
-* Clase: Empresa
+**Clase: Empresa**
 
 Atributos:
 - cuit
@@ -305,7 +305,7 @@ Métodos:
 * recuperarContraseña()
 ***
 
-* Clase: Perfil
+**Clase: Perfil**
 
 Atributos:
 * idPerfil: int
@@ -456,6 +456,5 @@ Métodos:
 * MostrarEmpresa()
 ***
 # 4- Realizar el diagrama de Clases:
-![diagrama_de_clases](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/1327770/3da35edc-51bd-4518-86fe-ab97850a7ba9)
-
+![Image](https://github.com/MassiveCashGuys/proyecto-final-tsds-ispc/assets/95646667/ea58a82f-3b1b-4743-9d23-f609e074924c)
 
