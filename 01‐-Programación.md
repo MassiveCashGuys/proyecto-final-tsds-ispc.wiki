@@ -178,7 +178,7 @@ Nuestro equipo definió utilizar las siguientes nomenclaturas:
 
 * Atributos -> Lower Camel Case.
 
-**Clase: Inversor**
+**Clase: **Inversor****
 
 Atributos:
 * cuit : int
@@ -208,7 +208,7 @@ Métodos:
 * mostrarInversor()
 ***
 
-**Clase: TipoInversor**
+**Clase: **TipoInversor****
 
 Atributos:
 * idTipoInversor: int
@@ -223,7 +223,7 @@ Métodos:
 * crearTipoInversor()
 ***
 
-Clase: TipoDocumento
+**Clase: **TipoDocumento****
 
 Atributos:
 * idTipoDocumento : int
@@ -238,7 +238,7 @@ Métodos:
 * mostrarTipoDocumento()
 ***
 
-Clase: Transaccion
+**Clase: **Transaccion****
 
 Atributos:
 * idTransaccion: int
@@ -275,7 +275,7 @@ Métodos:
 ***
 
 
-Clase: TipoTransaccion
+**Clase: TipoTransaccion**
 
 Atributos:
 * idTipoTransaccion: int
@@ -290,7 +290,7 @@ Métodos:
 * crearTipoTransaccion()
 ***
 
-Clase: User
+**Clase: User**
 
 Atributos:
 * usuario:String
@@ -310,7 +310,7 @@ Métodos:
 * recuperarContraseña()
 ***
 
-Clase: Perfil
+<<
 
 Atributos:
 * idPerfil: int
@@ -327,7 +327,7 @@ Métodos:
 * crearPerfil()
 ***
 
-Clase: Permiso
+**Clase: Permiso**
 
 Atributos:
 * idPermiso: int
@@ -343,7 +343,7 @@ Métodos:
 * crearPermiso()
 ***
 
-Clase: Portafolio
+**Clase: Portafolio**
 
 Atributos:
 * idPortafolio : int
@@ -370,7 +370,7 @@ Métodos:
 ***
 
 
-Clase: DetallePortafolio
+**Clase: DetallePortafolio**
 
 Atributos:
 * idDetallePortafolio : int
@@ -407,7 +407,7 @@ Métodos:
 
 
 
-Clase: Accion
+**Clase: Accion**
 
 Atributos:
 * idAccion : int
@@ -449,7 +449,7 @@ Métodos:
 * crearEmpresa()
 ***
 
-Clase: Empresa
+**Clase: Empresa**
 * obtenerCuit()
 * modificarCuit()
 * obtenerRazonSocial()
